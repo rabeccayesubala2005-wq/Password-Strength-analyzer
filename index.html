@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Strength Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Password Strength Analyzer</h1>
+
+        <p>Check how strong your password is.</p>
+
+    
+            <div class="password-field">
+    <input type="password" id="password" placeholder="Enter your password">
+
+    <button type="button" id="toggleButton" onclick="togglePassword()">
+        Show
+    </button>
+</div>
+        
+
+        <button onclick="checkPassword()">
+            Check Strength
+        </button>
+
+        <h3 id="result">Your result will appear here</h3>
+        <div class="strength-meter">
+    <div id="strength-bar"></div>
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
