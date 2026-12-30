@@ -39,24 +39,3 @@ Created as my first web development project while exploring programming and cybe
 
 Rabecca Y.
 
-<div align="right">
-
-  <!-- PROJECT BANNER -->
-  <img
-    src="<img width="1241" height="1267" alt="Password Strength Analyzer Banner" src="https://github.com/user-attachments/assets/d7e16b61-67c6-47de-a403-753586f7b276" />
-"
-    width="200%"
-    alt="Password Strength Analyzer Banner"
-    align= "right"
-  />
-
-  <br><br>
-
-  <!-- ANIMATED PROJECT DEMO -->
-  <img
-    src="https://1drv.ms/i/c/1a8eede4181b76d1/IQAe9JNnEz11TYz-1Kb5O_iHAZMH-QwJNzYIBva1HbxF_B0?e=ujQ8XV"
-    width="200"
-    align="right"
-  />
-
-</div>
