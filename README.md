@@ -1,26 +1,40 @@
-🔐 Password Strength Analyzer
+<div align="center">
 
-Build stronger passwords. Understand better security.
+# 🔐 Password Strength Analyzer
 
-A simple and interactive web application that evaluates password strength using JavaScript.
+### Build stronger passwords. Understand better security.
 
-✨ Features
+**HTML · CSS · JavaScript**
+
+</div>
+
+---
+
+## 🛡️ About the Project
+
+An interactive password security checker that helps users understand password strength through a simple and colourful interface.
+
+## 🎬 Live Project Demonstration
+
+<!-- We will insert our animated GIF here -->
+
+## ✨ Features
 
 - Password strength evaluation
 - Weak, Moderate and Strong indicators
 - Colour-coded strength meter
-- Show and Hide password functionality
+- Show / Hide password functionality
 
-🛠️ Technologies
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 
-🎯 About This Project
+## 🎯 Project Goal
 
-This is my first mini project, created as part of my journey into web development and cybersecurity.
+Created as my first web development project while exploring programming and cybersecurity.
 
-👩‍💻 Developer
+## 👩‍💻 Developer
 
 Rabecca Y.
